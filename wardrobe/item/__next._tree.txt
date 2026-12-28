@@ -1,0 +1,6 @@
+:HL["/smart-wardrobe/_next/static/css/b038a7b7835d0b23.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"item","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"wardrobe","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
+0:{"b":"POeknWbmMz9CO_2sRCaNZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
