@@ -7,7 +7,7 @@
 7:"static/chunks/app/not-found-ccdff74df9b7dad4.js"
 8:I[9568,["568","$6","345","$7"],""]
 c:"static/chunks/210-7a34bc33a14179b6.js"
-d:"static/chunks/651-b5ee03a9d9e1ee63.js"
+d:"static/chunks/651-84a89df60da813cf.js"
 e:"static/chunks/app/(app)/layout-e09e5844416272c9.js"
 f:I[8818,["568","$6","210","$c","651","$d","944","$e"],"StoreProvider"]
 10:I[8013,["568","$6","210","$c","651","$d","944","$e"],"Shell"]
@@ -15,7 +15,7 @@ f:I[8818,["568","$6","210","$c","651","$d","944","$e"],"StoreProvider"]
 19:I[1076,[],"ClientPageRoot"]
 1a:"static/chunks/384e7cea-6a5e36f721375d7f.js"
 1b:"static/chunks/170-3c042304a98ecfc2.js"
-1c:"static/chunks/856-f3110cc8737ccd8a.js"
+1c:"static/chunks/856-422cabe4b5abc9f1.js"
 1d:"static/chunks/582-89734b272a02b030.js"
 1e:"static/chunks/app/(app)/wardrobe/new/page-1b7a183b82f68718.js"
 1f:I[4826,["147","$1a","568","$6","210","$c","170","$1b","651","$d","856","$1c","582","$1d","265","$1e"],"default"]
@@ -25,7 +25,7 @@ f:I[8818,["568","$6","210","$c","651","$d","944","$e"],"StoreProvider"]
 27:"MetadataBoundary"
 28:I[1872,[],"$27"]
 29:I[2569,[],"IconMark"]
-:HL["/smart-wardrobe/_next/static/css/9086e2db7d9c05e6.css","style"]
+:HL["/smart-wardrobe/_next/static/css/a766f9dbd23f9ef7.css","style"]
 a:X
 15:X
 15:C
@@ -33,7 +33,7 @@ a:X
 16:[["children",{"s":"new","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@17","v":"$15","s":"$a"},"c":"$Q18"}]]
 13:[["children",{"s":"wardrobe","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@14","v":"$15","s":"$a"},"c":"$Q16"}]]
 b:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lf",null,{"mode":"demo","aiName":"","children":["$","$L10",null,{"children":["$","$11",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]}]}]}]]}],"p":"$@12","v":null,"s":"$a"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/smart-wardrobe/_next/static/css/9086e2db7d9c05e6.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_46e3ba __variable_5ac9e0","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.theme===\"dark\")document.documentElement.dataset.theme=\"dark\"}catch(e){}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh max-w-md flex-col items-start justify-center gap-4 p-6","children":[["$","h1",null,{"className":"text-3xl","children":"Такой страницы нет"}],["$","p",null,{"className":"text-soft","children":"Возможно, вещь или образ уже удалены."}],["$","$L8",null,{"href":"/","className":"rounded-full bg-btn px-6 py-3 text-btn-ink","children":"На главную"}]]}],[]]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#F7F6F2"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Smart Wardrobe"}],["$","meta","1",{"name":"description","content":"Твой гардероб. Твой стиль. Твои умные решения."}],["$","meta","2",{"name":"application-name","content":"Smart Wardrobe"}],["$","link","3",{"rel":"manifest","href":"/smart-wardrobe/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Гардероб"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","9",{"rel":"icon","href":"/smart-wardrobe/icons/192.png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/smart-wardrobe/icons/180.png"}],["$","$L29","11",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$a"}},"u":"$@2b","b":"acW2t-3XyBR6gwZae04b8"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/smart-wardrobe/_next/static/css/a766f9dbd23f9ef7.css","precedence":"next"}]],["$","html",null,{"lang":"ru","className":"__variable_46e3ba __variable_5ac9e0","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.theme===\"dark\")document.documentElement.dataset.theme=\"dark\"}catch(e){}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh max-w-md flex-col items-start justify-center gap-4 p-6","children":[["$","h1",null,{"className":"text-3xl","children":"Такой страницы нет"}],["$","p",null,{"className":"text-soft","children":"Возможно, вещь или образ уже удалены."}],["$","$L8",null,{"href":"/","className":"rounded-full bg-btn px-6 py-3 text-btn-ink","children":"На главную"}]]}],[]]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#F7F6F2"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Smart Wardrobe"}],["$","meta","1",{"name":"description","content":"Твой гардероб. Твой стиль. Твои умные решения."}],["$","meta","2",{"name":"application-name","content":"Smart Wardrobe"}],["$","link","3",{"rel":"manifest","href":"/smart-wardrobe/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Гардероб"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","9",{"rel":"icon","href":"/smart-wardrobe/icons/192.png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/smart-wardrobe/icons/180.png"}],["$","$L29","11",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$a"}},"u":"$@2b","b":"cSvoj-7t3tRli4cbN-S8f"}
 20:{}
 21:"$18:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 23:null

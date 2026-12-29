@@ -7,7 +7,7 @@
 7:"static/chunks/app/not-found-ccdff74df9b7dad4.js"
 8:I[9568,["568","$6","345","$7"],""]
 a:"static/chunks/210-7a34bc33a14179b6.js"
-b:"static/chunks/651-b5ee03a9d9e1ee63.js"
+b:"static/chunks/651-84a89df60da813cf.js"
 c:"static/chunks/app/(app)/layout-e09e5844416272c9.js"
 d:I[8818,["568","$6","210","$a","651","$b","944","$c"],"StoreProvider"]
 e:I[8013,["568","$6","210","$a","651","$b","944","$c"],"Shell"]
@@ -15,7 +15,7 @@ f:"$Sreact.suspense"
 14:I[1076,[],"ClientPageRoot"]
 15:"static/chunks/384e7cea-6a5e36f721375d7f.js"
 16:"static/chunks/170-3c042304a98ecfc2.js"
-17:"static/chunks/856-f3110cc8737ccd8a.js"
+17:"static/chunks/856-422cabe4b5abc9f1.js"
 18:"static/chunks/582-89734b272a02b030.js"
 19:"static/chunks/app/(app)/wardrobe/new/page-1b7a183b82f68718.js"
 1a:I[4826,["147","$15","568","$6","210","$a","170","$16","651","$b","856","$17","582","$18","265","$19"],"default"]
@@ -25,13 +25,13 @@ f:"$Sreact.suspense"
 22:"MetadataBoundary"
 23:I[1872,[],"$22"]
 25:I[7567,[],"default",1]
-:HL["/smart-wardrobe/_next/static/css/9086e2db7d9c05e6.css","style"]
+:HL["/smart-wardrobe/_next/static/css/a766f9dbd23f9ef7.css","style"]
 11:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{"Component":"$1a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1b","$@1c"]}}],null,["$","$L1d",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":"new","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q13"}]]
 10:[["children",{"s":"wardrobe","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$11"},"c":"$Q12"}]]
 9:[["children",{"s":"(app)","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Ld",null,{"mode":"demo","aiName":"","children":["$","$Le",null,{"children":["$","$f",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Q10"}]]
-0:{"P":null,"c":["","wardrobe","new",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/smart-wardrobe/_next/static/css/9086e2db7d9c05e6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"__variable_46e3ba __variable_5ac9e0","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.theme===\"dark\")document.documentElement.dataset.theme=\"dark\"}catch(e){}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh max-w-md flex-col items-start justify-center gap-4 p-6","children":[["$","h1",null,{"className":"text-3xl","children":"Такой страницы нет"}],["$","p",null,{"className":"text-soft","children":"Возможно, вещь или образ уже удалены."}],["$","$L8",null,{"href":"/","className":"rounded-full bg-btn px-6 py-3 text-btn-ink","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":"$L21"}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L24"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$25",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"acW2t-3XyBR6gwZae04b8"}
+0:{"P":null,"c":["","wardrobe","new",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/smart-wardrobe/_next/static/css/a766f9dbd23f9ef7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"__variable_46e3ba __variable_5ac9e0","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(localStorage.theme===\"dark\")document.documentElement.dataset.theme=\"dark\"}catch(e){}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"mx-auto flex min-h-dvh max-w-md flex-col items-start justify-center gap-4 p-6","children":[["$","h1",null,{"className":"text-3xl","children":"Такой страницы нет"}],["$","p",null,{"className":"text-soft","children":"Возможно, вещь или образ уже удалены."}],["$","$L8",null,{"href":"/","className":"rounded-full bg-btn px-6 py-3 text-btn-ink","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":"$L21"}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L24"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$25",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"cSvoj-7t3tRli4cbN-S8f"}
 11:C
 1b:{}
 1c:"$13:0:1:d:r:props:children:0:props:serverProvidedParams:params"

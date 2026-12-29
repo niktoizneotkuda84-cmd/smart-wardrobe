@@ -1,5 +1,5 @@
-:HL["/smart-wardrobe/_next/static/css/9086e2db7d9c05e6.css","style"]
+:HL["/smart-wardrobe/_next/static/css/a766f9dbd23f9ef7.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"settings","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
-0:{"b":"acW2t-3XyBR6gwZae04b8","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cSvoj-7t3tRli4cbN-S8f","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
